@@ -1,0 +1,39 @@
+@import url('bootstrap');
+@import url('bootstrap-icons');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Raleway Variable', sans-serif;
+}
+
+nav ul li > a.active{
+  border-radius: 5px;
+  color: black;
+  background-color: rgb(150, 185, 230);
+}
+.price{
+  color: rgb(252, 57, 57);
+}
+.card{
+  margin-top: 1rem;
+  height: 600px;
+  align-items: center;
+}
+.dettaglio-card{
+  border: solid black;
+  border-radius: 12px;
+  background-color: antiquewhite;
+
+}
+.imgProdotto{
+  height: 300px;
+  width: 300px;
+  margin-top: 1rem;
+}
+.imgNotFound{
+   height: 400px;
+}
